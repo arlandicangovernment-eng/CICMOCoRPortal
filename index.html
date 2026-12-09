@@ -116,7 +116,7 @@ footer a{color:var(--gold-soft)}
 <main class="wrap">
   <section class="card" id="verify" aria-labelledby="vh">
     <h2 id="vh">Step 1: Verify your citizenship</h2>
-    <p class="sub">Enter your full name, first name to surname, exactly as registered, together with your DPN-AR (Designated Personal Number). Capitalization and extra spaces don’t matter.</p>
+    <p class="sub">Enter your full name, first name to surname, exactly as registered, together with your DPN-AR (Designated Passport Number). Capitalization and extra spaces don’t matter.</p>
     <div class="fields-row">
       <div class="f-name">
         <label for="nameInput">Full name</label>
@@ -148,7 +148,7 @@ footer a{color:var(--gold-soft)}
           <p><b>This is to certify that:</b></p>
           <div class="fields">
             <p><b>FULL NAME</b>: <span id="pvName">[FULL NAME OF REGISTERED CITIZEN]</span></p>
-            <p><b>DPN-AR</b>: <span id="pvDpn">[DESIGNATED PERSONAL NUMBER (DPN-AR)]</span></p>
+            <p><b>DPN-AR</b>: <span id="pvDpn">[DESIGNATED PASSPORT NUMBER (DPN-AR)]</span></p>
             <p><b>PROVINCE</b>: <span id="pvProv">[PROVINCE OF REGISTRATION, KINGDOM OF ARLANDICA]</span></p>
           </div>
           <p><i>is duly registered as a <b>citizen of the Kingdom of Arlandica.</b></i></p>
@@ -254,7 +254,7 @@ function lock(){
   $("dlBtn").disabled = true; $("cert").classList.add("locked");
   $("corSub").textContent = "Your certificate unlocks once your name and DPN-AR are verified.";
   $("pvDate").textContent = "[MM/DD/YYYY]"; $("pvName").textContent = "[FULL NAME OF REGISTERED CITIZEN]";
-  $("pvDpn").textContent = "[DESIGNATED PERSONAL NUMBER (DPN-AR)]";
+  $("pvDpn").textContent = "[DESIGNATED PASSPORT NUMBER (DPN-AR)]";
   $("pvProv").textContent = "[PROVINCE OF REGISTRATION, KINGDOM OF ARLANDICA]"; $("pvRef").textContent = "—";
 }
 
